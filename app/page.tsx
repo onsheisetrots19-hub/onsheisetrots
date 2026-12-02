@@ -1,157 +1,127 @@
-import { siteConfig } from "@/lib/site-config";
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+import { ProductCard } from "../components/product-card";
+import { products, salesPoints, siteConfig, upcomingEvents } from "../lib/site-config";
 
-const beers = [
-  {
-    style: "Tripel",
-    name: "Hoefijzer Tripel",
-    text: "Een karaktervol speciaalbier voor momenten die om iets bijzonders vragen.",
-  },
-  {
-    style: "Speciaalbier",
-    name: "EigenwHEIs",
-    text: "Een eigenzinnig bier met een naam die onmiskenbaar uit De Hei komt.",
-  },
-];
+export const metadata: Metadata = {
+  title: "Speciaalbier uit De Hei, Deurne",
+  description:
+    "Maak kennis met Brouwerij Ons Heise Trots uit De Hei in Deurne. Ontdek Hoefijzer Tripel en EigenwHEIs, vind verkooppunten en neem contact op.",
+};
 
 const questions = [
-  {
-    question: "Waar komt Ons Heise Trots vandaan?",
-    answer:
-      "Ons Heise Trots komt uit De Hei in Deurne. Wat begon bij een groep vrienden van de carnavalsvereniging, groeide uit tot een kleine speciaalbierbrouwerij.",
-  },
-  {
-    question: "Welke bieren brouwen jullie?",
-    answer:
-      "Ons assortiment bevat onder andere de Hoefijzer Tripel en EigenwHEIs. Volg onze socials voor actuele informatie.",
-  },
-  {
-    question: "Hoe kan ik bestellen?",
-    answer:
-      "Bestellen gaat rechtstreeks via e-mail of social media. Neem contact met ons op voor de actuele beschikbaarheid en mogelijkheden.",
-  },
+  ["Waar komt Ons Heise Trots vandaan?", "Ons Heise Trots is een lokale speciaalbierbrouwerij uit De Hei in Deurne, Noord-Brabant."],
+  ["Welke bieren brouwt Ons Heise Trots?", "Ons assortiment bestaat momenteel uit Hoefijzer Tripel en EigenwHEIs."],
+  ["Waar kan ik Ons Heise Trots kopen?", "Onze bieren zijn verkrijgbaar bij verkooppunten in Deurne en omgeving. Bekijk het actuele overzicht op de pagina Verkooppunten."],
+  ["Hoe kan ik rechtstreeks bestellen?", "Stuur ons een e-mail of bericht via Instagram of Facebook. We laten je weten wat op dat moment beschikbaar is."],
 ];
 
 export default function Home() {
+  const faqSchema = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: questions.map(([question, answer]) => ({
+      "@type": "Question",
+      name: question,
+      acceptedAnswer: { "@type": "Answer", text: answer },
+    })),
+  };
+
   return (
     <main>
-      <header className="header">
-        <a className="brand" href="#home" aria-label="Ons Heise Trots, home">
-          <span className="brand-mark">OHT</span>
-          <span>Ons Heise Trots<small>Speciaalbier uit De Hei</small></span>
-        </a>
-        <nav aria-label="Hoofdnavigatie">
-          <a href="#bieren">Onze bieren</a>
-          <a href="#verhaal">Ons verhaal</a>
-          <a href="#vragen">Veelgestelde vragen</a>
-          <a className="nav-cta" href="#contact">Contact & bestellen</a>
-        </nav>
-      </header>
-
-      <section className="hero" id="home">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <section className="hero hero--home">
+        <div className="hero-texture hero-texture--orange" aria-hidden="true" />
         <div className="hero-copy">
-          <p className="eyebrow"><i /> Gebrouwen met trots in De Hei</p>
+          <p className="eyebrow"><span className="eyebrow-dot" /> Brouwerij uit De Hei · Deurne</p>
           <h1>Speciale bieren voor <em>speciale momenten.</em></h1>
-          <p className="lead">
-            Wij zijn Ons Heise Trots: een kleine speciaalbierbrouwerij uit De Hei
-            in Deurne. Ontstaan uit vriendschap, carnaval en de zin om samen iets
-            moois te brouwen.
-          </p>
-          <div className="actions">
-            <a className="button" href="#bieren">Ontdek onze bieren <b>↘</b></a>
-            <a className="line-link" href="#contact">Stel ons een vraag <b>→</b></a>
+          <p className="hero-subtitle">Met trots gebrouwen, met plezier gedronken. Ontdek de speciaalbieren van Brouwerij Ons Heise Trots.</p>
+          <div className="hero-actions">
+            <Link className="button button--orange" href="/bieren">Ontdek onze bieren <span>↘</span></Link>
+            <Link className="button button--outline" href="/verkooppunten">Waar verkrijgbaar? <span>↗</span></Link>
           </div>
         </div>
-        <div className="hero-art" aria-label="Gestileerde illustratie van een bierglas">
-          <div className="sun" />
-          <div className="stamp">DE HEI<br /><span>✳</span><br />DEURNE</div>
-          <div className="glass"><div className="foam" /><div className="pour"><span>OHT</span></div></div>
-          <p>Met aandacht gebrouwen.<br />Samen het lekkerst.</p>
+        <div className="hero-product hero-product--orange">
+          <div className="hero-product__glow" />
+          <Image src="/hoefijzer-tripel.png" alt="Hoefijzer Tripel van Ons Heise Trots, een speciaalbier uit Deurne" width={800} height={1200} priority sizes="(max-width: 760px) 75vw, 35vw" />
+          <span className="hero-product__label">Hoefijzer Tripel <small>8,3% vol.</small></span>
         </div>
-        <div className="hero-foot"><span>01 / 04</span><span>Van De Hei, voor iedereen die graag samen proost</span><span>↓</span></div>
+        <div className="hero-meta"><span>Speciaalbier uit Noord-Brabant</span><span>De Hei · Deurne · sinds 2019</span></div>
       </section>
 
-      <section className="story section" id="verhaal">
-        <p className="kicker">Een verhaal uit De Hei <b>✳</b></p>
-        <div className="story-grid">
-          <h2>Begonnen met een groep vrienden. Gebrouwen voor mooie momenten.</h2>
+      <section className="section section--story">
+        <div className="section-heading">
+          <p className="eyebrow eyebrow--orange">Een verhaal uit De Hei</p>
+          <h2>Vriendschap werd een brouwerij.<br /><em>Trots werd Ons Heise Trots.</em></h2>
+        </div>
+        <div className="story-columns">
+          <p>Ons Heise Trots begon als initiatief van zes enthousiaste mensen uit de carnavalsvereniging. Sinds 2019 bouwen we stap voor stap aan ons lokale biermerk.</p>
           <div>
-            <p>
-              Ons Heise Trots begon bij een groep vrienden van de carnavalsvereniging.
-              Een gedeelde liefde voor gezelligheid en speciaalbier bracht ons op het
-              idee om zelf te gaan brouwen. Sinds 2019 maken we bieren waar we met
-              plezier onze naam op zetten.
-            </p>
-            <p>
-              We zijn trots op onze plek, op de mensen om ons heen en op elk bier
-              dat we met anderen kunnen delen. Geen ingewikkeld verhaal: gewoon
-              goed bier en samen genieten.
-            </p>
-            <a className="under-link" href="#contact">Leer ons kennen <span>↗</span></a>
+            <p>De recepten ontwikkelen we volledig in eigen beheer. Het brouwen zelf gebeurt bij een externe brouwerij. Zo combineren we onze eigen ideeën met de kennis en faciliteiten om er bier van te maken.</p>
+            <Link className="text-link" href="/over-ons">Lees ons verhaal <span>↗</span></Link>
           </div>
         </div>
       </section>
 
-      <section className="beers section" id="bieren">
-        <div className="beer-heading">
-          <div><p className="kicker">Met trots uit onze ketel</p><h2>Maak kennis met<br /><em>onze bieren.</em></h2></div>
-          <p>Elk bier heeft een eigen karakter. Samen hebben ze één ding gemeen: ze zijn gemaakt om van te genieten.</p>
+      <section className="section section--products">
+        <div className="section-title-row">
+          <div><p className="eyebrow eyebrow--orange">Gebrouwen met eigen karakter</p><h2>Onze bieren</h2></div>
+          <Link className="text-link" href="/bieren">Bekijk alle bieren <span>↗</span></Link>
         </div>
-        <div className="beer-grid">
-          {beers.map((beer, index) => (
-            <article className={index ? "beer-card card-green" : "beer-card"} key={beer.name}>
-              <div className="card-top"><span>0{index + 1} / OHT</span><span>Gebrouwen in De Hei</span></div>
-              <div className="bottle" aria-hidden="true"><div className="cap" /><div className="neck" /><div className="body"><span>ONS<br />HEISE<br /><b>TROTS</b></span></div></div>
-              <div className="beer-info"><div><p>{beer.style}</p><h3>{beer.name}</h3></div><span className="arrow">↗</span></div>
-              <p className="beer-text">{beer.text}</p>
+        <div className="product-grid">
+          {products.map((product) => <ProductCard key={product.slug} product={product} />)}
+        </div>
+      </section>
+
+      <section className="section section--retail">
+        <div className="section-heading">
+          <p className="eyebrow eyebrow--orange">Lokaal te vinden</p>
+          <h2>Proef Ons Heise Trots<br />in Deurne en omgeving.</h2>
+          <p className="section-intro">Onze bieren zijn verkrijgbaar bij lokale winkels, sportkantines, horecazaken en andere verkooppunten.</p>
+          <Link className="button button--outline" href="/verkooppunten">Bekijk alle verkooppunten <span>↗</span></Link>
+        </div>
+        <div className="retail-feature">
+          <div className="contour contour--orange" aria-hidden="true" />
+          <p className="retail-number">{salesPoints.length}</p>
+          <p>lokale verkooppunten</p>
+          <span>Deurne · Liessel · omgeving</span>
+        </div>
+      </section>
+
+      <section className="section section--events">
+        <div className="section-title-row">
+          <div><p className="eyebrow eyebrow--orange">Samen proosten in de buurt</p><h2>Ontmoet ons op een evenement.</h2></div>
+          <Link className="text-link" href="/evenementen">Evenementen bekijken <span>↗</span></Link>
+        </div>
+        <div className="event-grid">
+          {upcomingEvents.map((event) => (
+            <article className="event-card" key={event.name}>
+              <span className="event-symbol" aria-hidden="true">✦</span>
+              <p className="eyebrow eyebrow--muted">{event.place}</p>
+              <h3>{event.name}</h3>
+              <p>{event.note}</p>
             </article>
           ))}
         </div>
-        <p className="availability">Vraag ons naar de actuele beschikbaarheid en bestelopties.</p>
+        <p className="small-note">Data en aanwezigheid kunnen wijzigen. Volg onze socials voor de actuele agenda.</p>
       </section>
 
-      <section className="quote"><span>✳</span><blockquote>“Een goed bier maakt een mooi moment nóg mooier.”</blockquote><small>— Ons Heise Trots</small></section>
-
-      <section className="faq section" id="vragen">
+      <section className="instagram-band">
+        <div className="contour contour--orange" aria-hidden="true" />
         <div>
-          <p className="kicker">Goed om te weten</p>
-          <h2>Veelgestelde<br /><em>vragen.</em></h2>
-          <p className="faq-intro">Staat je vraag er niet tussen? Stuur ons gerust een bericht.</p>
-          <a className="under-link" href="#contact">Neem contact op <span>↗</span></a>
+          <p className="eyebrow">Volg Ons Heise Trots</p>
+          <h2>Een kijkje in<br />ons bierverhaal.</h2>
         </div>
-        <div className="faq-list">
-          {questions.map(({ question, answer }, index) => (
-            <details key={question}>
-              <summary><span>0{index + 1}</span>{question}<b>+</b></summary>
-              <p>{answer}</p>
-            </details>
-          ))}
-        </div>
+        <p>Nieuwe bieren, lokale evenementen en momenten uit De Hei delen we op Instagram en Facebook.</p>
+        <a className="button button--light" href={siteConfig.instagram} target="_blank" rel="noreferrer">Volg ons op Instagram <span>↗</span></a>
       </section>
 
-      <section className="contact" id="contact">
-        <div className="contact-inner">
-          <p className="eyebrow"><i /> Zin in een goed gesprek?</p>
-          <h2>Proost je met<br /><em>ons mee?</em></h2>
-          <p className="lead">Wil je iets weten over onze bieren, bestellen of samenwerken? Stuur ons een bericht. We helpen je graag verder.</p>
-          <div className="contact-actions">
-            {siteConfig.email ? (
-              <a className="button" href={"mailto:" + siteConfig.email}>Mail Ons Heise Trots <b>↗</b></a>
-            ) : (
-              <span className="contact-placeholder">Vul het e-mailadres in in lib/site-config.ts</span>
-            )}
-            {siteConfig.instagram ? <a className="social-link" href={siteConfig.instagram}>Instagram ↗</a> : null}
-            {siteConfig.facebook ? <a className="social-link" href={siteConfig.facebook}>Facebook ↗</a> : null}
-          </div>
-          <div className="contact-seal">SPECIALE<br />BIEREN<br /><span>✳</span><br />SPECIALE<br />MOMENTEN</div>
-        </div>
+      <section className="contact-cta">
+        <p className="eyebrow eyebrow--orange">Een vraag over bier of bestellen?</p>
+        <h2>Neem contact op.<br /><em>We helpen je graag.</em></h2>
+        <Link className="button button--orange" href="/contact">Contact & bestellen <span>↗</span></Link>
       </section>
-
-      <footer className="footer">
-        <a className="brand footer-brand" href="#home"><span className="brand-mark">OHT</span><span>Ons Heise Trots<small>Speciaalbier uit De Hei</small></span></a>
-        <p>Met trots gebrouwen in De Hei, Deurne.</p>
-        <div><a href="#bieren">Onze bieren</a><a href="#verhaal">Ons verhaal</a><a href="#contact">Contact</a></div>
-        <small>Alcohol is geen product voor minderjarigen. Geniet bewust.</small>
-      </footer>
     </main>
   );
 }
