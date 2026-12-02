@@ -10,6 +10,7 @@ export function SiteFooter() {
         <div className="footer-socials">
           <a href={siteConfig.instagram} target="_blank" rel="noreferrer">Instagram ↗</a>
           <a href={siteConfig.facebook} target="_blank" rel="noreferrer">Facebook ↗</a>
+          <a href={siteConfig.untappd} target="_blank" rel="noreferrer">Untappd ↗</a>
           <a href={"mailto:" + siteConfig.email}>E-mail ↗</a>
         </div>
       </div>

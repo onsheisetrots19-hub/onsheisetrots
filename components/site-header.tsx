@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { siteConfig } from "../lib/site-config";
 
 const links = [
   { href: "/bieren", label: "Onze bieren" },
@@ -17,6 +18,7 @@ export function SiteHeader() {
       </Link>
       <nav aria-label="Hoofdnavigatie">
         {links.map((link) => <Link href={link.href} key={link.href}>{link.label}</Link>)}
+        <a href={siteConfig.untappd} target="_blank" rel="noreferrer">Untappd ↗</a>
         <Link className="nav-cta" href="/contact">Bestellen <span>↗</span></Link>
       </nav>
     </header>

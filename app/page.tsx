@@ -47,7 +47,7 @@ export default function Home() {
           <Image src="/hoefijzer-tripel.png" alt="Hoefijzer Tripel van Ons Heise Trots, een speciaalbier uit Deurne" width={800} height={1200} priority sizes="(max-width: 760px) 75vw, 35vw" />
           <span className="hero-product__label">Hoefijzer Tripel <small>8,3% vol.</small></span>
         </div>
-        <div className="hero-meta"><span>Speciaalbier uit Noord-Brabant</span><span>De Hei · Deurne · sinds 2019</span></div>
+        <div className="hero-meta"><span>De Hei · Deurne · sinds 2019</span></div>
       </section>
 
       <section className="section section--story">

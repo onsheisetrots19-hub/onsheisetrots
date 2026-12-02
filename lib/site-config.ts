@@ -3,6 +3,7 @@ export const siteConfig = {
   email: "onsheisetrots19@gmail.com",
   instagram: "https://www.instagram.com/onsheisetrots/",
   facebook: "https://www.facebook.com/profile.php?id=100086629066981",
+  untappd: "https://untappd.com/OnsHeiseTrots",
   location: "De Hei, Deurne, Noord-Brabant",
   siteUrl:
     process.env.NEXT_PUBLIC_SITE_URL ||
