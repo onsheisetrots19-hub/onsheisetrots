@@ -5,7 +5,7 @@ import { ProductCard } from "../components/product-card";
 import { products, salesPoints, siteConfig, upcomingEvents } from "../lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Speciaalbier uit De Hei, Deurne",
+  title: { absolute: "Ons Heise Trots | Homepage" },
   description:
     "Maak kennis met Brouwerij Ons Heise Trots uit De Hei in Deurne. Ontdek Hoefijzer Tripel en EigenwHEIs, vind verkooppunten en neem contact op.",
 };
@@ -18,6 +18,13 @@ const questions = [
 ];
 
 export default function Home() {
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Ons Heise Trots",
+    alternateName: "Brouwerij Ons Heise Trots",
+    url: siteConfig.siteUrl,
+  };
   const faqSchema = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
@@ -30,6 +37,7 @@ export default function Home() {
 
   return (
     <main>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
       <section className="hero hero--home">
         <div className="hero-texture hero-texture--orange" aria-hidden="true" />

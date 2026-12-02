@@ -8,14 +8,15 @@ import { siteConfig } from "../lib/site-config";
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.siteUrl),
   title: {
-    default: "Brouwerij Ons Heise Trots | Speciaalbier uit Deurne",
+    default: "Ons Heise Trots | Homepage",
     template: "%s | Ons Heise Trots",
   },
   description:
     "Ontdek Brouwerij Ons Heise Trots: een lokale speciaalbierbrouwerij uit De Hei in Deurne. Speciale bieren voor speciale momenten.",
-  applicationName: siteConfig.name,
+  applicationName: "Ons Heise Trots",
   openGraph: {
-    title: "Brouwerij Ons Heise Trots | Speciaalbier uit Deurne",
+    title: "Ons Heise Trots | Homepage",
+    siteName: "Ons Heise Trots",
     description:
       "Lokale speciaalbierbrouwerij uit De Hei, Deurne. Ontdek Hoefijzer Tripel en EigenwHEIs.",
     locale: "nl_NL",
