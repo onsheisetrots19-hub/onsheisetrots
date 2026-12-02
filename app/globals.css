@@ -29,7 +29,7 @@
 }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; background: var(--black); }
-body { margin: 0; background: var(--black); color: var(--white); font-family: Arial, Helvetica, sans-serif; }
+body { margin: 0; background: var(--black); color: var(--white); font-family: "EDO", Arial, sans-serif; }
 a { color: inherit; text-decoration: none; }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
 img { max-width: 100%; }
@@ -61,8 +61,8 @@ img { max-width: 100%; }
 .hero-product { position: relative; display: flex; align-items: center; justify-content: center; min-height: 475px; }
 .hero-product img { position: relative; z-index: 2; width: min(100%,500px); height: 490px; object-fit: contain; filter: drop-shadow(0 22px 40px rgba(0,0,0,.7)); }
 .hero-product__glow { position: absolute; width: min(34vw,390px); aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle,rgba(251,185,7,.22),rgba(170,39,1,.12) 48%,transparent 72%); }
-.hero-product__label { position: absolute; z-index: 3; right: 3%; bottom: 10%; padding: 12px 15px; border-left: 2px solid var(--orange); background: rgba(5,6,7,.86); font: 16px Georgia,serif; }
-.hero-product__label small { display: block; margin-top: 5px; color: var(--yellow); font: 9px Arial,sans-serif; letter-spacing: .14em; text-transform: uppercase; }
+.hero-product__label { position: absolute; z-index: 3; right: 3%; bottom: 10%; padding: 12px 15px; border-left: 2px solid var(--orange); background: rgba(5,6,7,.86); font: 16px "EDO",Arial,sans-serif; }
+.hero-product__label small { display: block; margin-top: 5px; color: var(--yellow); font: 9px "EDO",Arial,sans-serif; letter-spacing: .14em; text-transform: uppercase; }
 .hero-texture { position: absolute; z-index: 0; pointer-events: none; opacity: .2; background-repeat: no-repeat; }
 .hero-texture--orange { top: 0; right: 0; width: 182px; height: 181px; background-image: url("/kleurpalet-oranje.png"); background-size: 868px 435px; background-position: -247px 0; }
 .hero-texture--blue { top: 10px; right: 4%; width: 365px; height: 212px; background-image: url("/kleurpalet-blauw.png"); background-size: 870px 444px; background-position: -252px -7px; }
@@ -98,7 +98,7 @@ img { max-width: 100%; }
 .section--retail { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 7%; background: #0b0d0f; }
 .section-intro { max-width: 490px; margin: 20px 0 25px; }
 .retail-feature { position: relative; min-height: 285px; display: flex; flex-direction: column; align-items: center; justify-content: center; overflow: hidden; border: 1px solid rgba(241,92,0,.4); background: radial-gradient(ellipse at center,rgba(241,92,0,.18),transparent 65%),#0b0d0f; text-align: center; }
-.retail-number { margin: 0; color: var(--yellow); font: 400 112px/.9 Georgia,serif; }
+.retail-number { margin: 0; color: var(--yellow); font: 400 112px/.9 "Grobold",Arial,sans-serif; }
 .retail-feature > p:not(.retail-number) { margin: 13px 0 8px; font-size: 13px; }
 .retail-feature > span { color: var(--muted); font-size: 9px; letter-spacing: .14em; text-transform: uppercase; }
 .contour { position: absolute; pointer-events: none; opacity: .26; background-repeat: no-repeat; }
@@ -124,9 +124,9 @@ img { max-width: 100%; }
 .contact-cta .button { margin: 0 auto; }
 .site-footer { padding: 37px clamp(24px,6vw,88px) 20px; background: #020303; }
 .footer-top { display: grid; grid-template-columns: 1fr 1fr 1fr; align-items: center; gap: 20px; padding-bottom: 28px; border-bottom: 1px solid var(--line); }
-.footer-wordmark { font: 800 17px Arial,sans-serif; letter-spacing: .12em; }
+.footer-wordmark { font: 800 17px "EDO",Arial,sans-serif; letter-spacing: .12em; }
 .footer-wordmark span { display: block; margin-top: 7px; color: var(--orange); font-size: 8px; letter-spacing: .19em; }
-.footer-top > p { color: var(--muted); font: italic 15px Georgia,serif; text-align: center; }
+.footer-top > p { color: var(--muted); font: italic 15px "EDO",Arial,sans-serif; text-align: center; }
 .footer-socials { display: flex; justify-content: flex-end; gap: 18px; font-size: 10px; }
 .footer-socials a:hover { color: var(--yellow); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 17px; color: #747a7b; font-size: 9px; }
@@ -144,7 +144,7 @@ img { max-width: 100%; }
 .detail-copy h1 { margin: 0 0 18px; font: 400 clamp(47px,6vw,78px)/.98 Georgia,serif; letter-spacing: -.05em; }
 .product-detail--blue .detail-copy h1 { color: var(--blue-light); }
 .product-detail--orange .detail-copy h1 { color: var(--orange); }
-.detail-lead { color: var(--white); font: 20px/1.5 Georgia,serif; }
+.detail-lead { color: var(--white); font: 20px/1.5 "EDO",Arial,sans-serif; }
 .detail-copy > p:not(.eyebrow):not(.detail-lead) { max-width: 470px; color: var(--muted); font-size: 13px; line-height: 1.9; }
 .detail-image { position: relative; display: flex; align-items: center; justify-content: center; min-height: 520px; }
 .detail-image img { position: relative; z-index: 1; width: 100%; height: 580px; object-fit: contain; transform: scale(1.25); filter: drop-shadow(0 25px 35px rgba(0,0,0,.7)); }
@@ -153,7 +153,7 @@ img { max-width: 100%; }
 .detail-image--orange .detail-glow { background: radial-gradient(circle,rgba(241,92,0,.23),rgba(251,185,7,.08) 52%,transparent 70%); }
 .specs { display: flex; flex-wrap: wrap; gap: 25px; margin: 27px 0; }
 .specs span { color: var(--muted); font-size: 9px; letter-spacing: .1em; text-transform: uppercase; }
-.specs strong { display: block; margin-top: 8px; color: var(--white); font: 16px Georgia,serif; letter-spacing: 0; text-transform: none; }
+.specs strong { display: block; margin-top: 8px; color: var(--white); font: 16px "EDO",Arial,sans-serif; letter-spacing: 0; text-transform: none; }
 .product-detail--blue .detail-actions .text-link { border-color: var(--blue-bright); }
 .product-detail--blue .detail-actions .text-link span { color: var(--blue-light); }
 .detail-footer { display: flex; justify-content: space-between; align-items: center; gap: 25px; border-top: 1px solid var(--line); background: #08090a; }
@@ -161,7 +161,7 @@ img { max-width: 100%; }
 .about-story { display: grid; grid-template-columns: .8fr 1.2fr; gap: 10%; }
 .about-story h2 { font-size: clamp(36px,4vw,52px); }
 .about-story > div:last-child p { color: var(--muted); font-size: 13px; line-height: 1.9; }
-.about-story strong { color: var(--orange); font: italic 20px Georgia,serif; }
+.about-story strong { color: var(--orange); font: italic 20px "EDO",Arial,sans-serif; }
 .about-values { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: var(--line); }
 .about-values > div { padding: 36px clamp(22px,5vw,72px); background: #0b0d0f; }
 .about-values span { color: var(--orange); font-size: 10px; }
@@ -189,7 +189,7 @@ img { max-width: 100%; }
 .contact-details > p { max-width: 340px; margin-top: 22px; color: var(--muted); font-size: 12px; line-height: 1.8; }
 .contact-form { display: grid; gap: 15px; }
 .contact-form label { display: grid; gap: 7px; color: #d4d7d7; font-size: 10px; }
-.contact-form input, .contact-form textarea { width: 100%; padding: 12px 13px; border: 1px solid rgba(255,255,255,.2); border-radius: 0; outline: none; background: #101315; color: var(--white); font: 13px Arial,sans-serif; }
+.contact-form input, .contact-form textarea { width: 100%; padding: 12px 13px; border: 1px solid rgba(255,255,255,.2); border-radius: 0; outline: none; background: #101315; color: var(--white); font: 13px "EDO",Arial,sans-serif; }
 .contact-form input:focus, .contact-form textarea:focus { border-color: var(--orange); }
 .contact-form textarea { resize: vertical; }
 .contact-form .button { justify-self: start; cursor: pointer; }
@@ -205,7 +205,7 @@ img { max-width: 100%; }
 }
 
 /* Brand fonts and the horizontal team photo slider */
-h1, h2, h3, .site-header nav, .hero-meta { font-family: "Grobold", Arial, sans-serif; }
+h1, h2, h3 { font-family: "Grobold", Arial, sans-serif; }
 .hero-meta { justify-content: flex-end; }
 .button, .nav-cta { font-family: "EDO", Impact, sans-serif; text-transform: uppercase; letter-spacing: .04em; }
 .about-team { overflow: hidden; background: #08090a; }
