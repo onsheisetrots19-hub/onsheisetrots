@@ -42,7 +42,6 @@ export default function Home() {
       <section className="hero hero--home">
         <div className="hero-texture hero-texture--orange" aria-hidden="true" />
         <div className="hero-copy">
-          <p className="eyebrow"><span className="eyebrow-dot" /> Brouwerij uit De Hei · Deurne</p>
           <h1>Speciale bieren voor <em>speciale momenten.</em></h1>
           <p className="hero-subtitle">Met trots gebrouwen, met plezier gedronken. Ontdek de speciaalbieren van Brouwerij Ons Heise Trots.</p>
           <div className="hero-actions">
@@ -50,12 +49,18 @@ export default function Home() {
             <Link className="button button--outline" href="/verkooppunten">Waar verkrijgbaar? <span>↗</span></Link>
           </div>
         </div>
-        <div className="hero-product hero-product--orange">
-          <div className="hero-product__glow" />
-          <Image src="/hoefijzer-tripel.png" alt="Hoefijzer Tripel van Ons Heise Trots, een speciaalbier uit Deurne" width={800} height={1200} priority sizes="(max-width: 760px) 75vw, 35vw" />
-          <span className="hero-product__label">Hoefijzer Tripel <small>8,3% vol.</small></span>
+        <div className="hero-products" aria-label="Onze bieren">
+          <Link className="hero-product hero-product--blue" href="/bieren/eigenwheis" aria-label="Ontdek EigenwHEIs">
+            <div className="hero-product__glow" />
+            <Image src="/eigenwheis.png" alt="Fles EigenwHEIs speciaalbier van Ons Heise Trots, 6,2% alcohol" width={800} height={1200} priority sizes="(max-width: 760px) 42vw, 18vw" />
+            <span className="hero-product__label">EigenwHEIs <small>6,2% vol.</small></span>
+          </Link>
+          <Link className="hero-product hero-product--orange" href="/bieren/hoefijzer-tripel" aria-label="Ontdek Hoefijzer Tripel">
+            <div className="hero-product__glow" />
+            <Image src="/hoefijzer-tripel.png" alt="Fles Hoefijzer Tripel van Ons Heise Trots, 8,3% alcohol" width={800} height={1200} sizes="(max-width: 760px) 42vw, 18vw" />
+            <span className="hero-product__label">Hoefijzer Tripel <small>8,3% vol.</small></span>
+          </Link>
         </div>
-        <div className="hero-meta"><span>De Hei · Deurne · sinds 2019</span></div>
       </section>
 
       <section className="section section--story">
