@@ -24,7 +24,7 @@ export const products = [
     alt: "Fles EigenwHEIs speciaalbier van Brouwerij Ons Heise Trots",
     accent: "blue",
     description:
-      "EigenwHEIs is een eigen speciaalbier van Ons Heise Trots. De naam en het bier zijn geworteld in De Hei. Vraag ons naar de actuele beschikbaarheid.",
+      "EigenwHEIs is een soepel tarwebier van 6,2%, ontwikkeld door vrienden uit De Hei in Deurne. Met gerst, tarwe en hop is dit toegankelijke speciaalbier gemaakt om samen van te genieten. Vraag ons naar de actuele beschikbaarheid.",
   },
   {
     slug: "hoefijzer-tripel",
@@ -36,7 +36,7 @@ export const products = [
     alt: "Fles Hoefijzer Tripel van Brouwerij Ons Heise Trots",
     accent: "orange",
     description:
-      "Hoefijzer Tripel is een eigen speciaalbier van Ons Heise Trots en sinds 2022 onderdeel van ons assortiment.",
+      "Hoefijzer Tripel is een Belgische tripel van 8,3% met een subtiele hoptoets en een vleugje zoethoutwortel. Dit speciaalbier van Ons Heise Trots uit Deurne maakt sinds 2022 deel uit van ons assortiment.",
   },
 ];
 
