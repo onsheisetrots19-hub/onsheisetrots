@@ -33,7 +33,7 @@ body { margin: 0; background: var(--black); color: var(--white); font-family: "E
 a { color: inherit; text-decoration: none; }
 a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--yellow); outline-offset: 3px; }
 img { max-width: 100%; }
-.site-header { position: relative; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 18px clamp(22px,6vw,88px); border-bottom: 1px solid var(--line); background: rgba(5,6,7,.96); }
+.site-header { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 18px clamp(22px,6vw,88px); background: rgba(5,6,7,.98); }
 .brand { display: inline-flex; align-items: center; min-width: 185px; }
 .brand img { display: block; width: 190px; height: auto; }
 .site-header nav { display: flex; align-items: center; gap: clamp(14px,2.4vw,34px); font-size: 12px; }
@@ -78,7 +78,7 @@ img { max-width: 100%; }
 .section--story > *, .section--products > *, .section--events > *, .contact-cta > * { position: relative; z-index: 1; }
 .hero-meta { position: absolute; right: clamp(24px,6vw,88px); bottom: 20px; left: clamp(24px,6vw,88px); display: flex; justify-content: space-between; color: #858b8c; font-size: 9px; letter-spacing: .13em; text-transform: uppercase; }
 .section { position: relative; padding: 92px clamp(24px,8vw,120px); }
-.section--story { border-top: 1px solid var(--line); background: #08090a; }
+.section--story { background: #08090a; }
 .section-heading { max-width: 780px; }
 .section-heading h2, .section-title-row h2, .about-story h2, .section--past-events h2 { margin: 0; font: 400 clamp(34px,4.6vw,58px)/1.08 Georgia,serif; letter-spacing: -.04em; }
 .story-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 10%; margin: 36px 0 0 26%; }
@@ -128,7 +128,7 @@ img { max-width: 100%; }
 .event-card p:not(.eyebrow) { color: var(--muted); font-size: 11px; line-height: 1.7; }
 .small-note { color: #858b8c; font-size: 10px; line-height: 1.7; }
 .section--events > .small-note, .section--past-events > .small-note { margin-top: 20px; }
-.instagram-band { position: relative; display: grid; grid-template-columns: 1fr .9fr auto; align-items: center; gap: 40px; min-height: 260px; padding: 55px clamp(24px,8vw,120px); overflow: hidden; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: #101113; }
+.instagram-band { position: relative; display: grid; grid-template-columns: 1fr .9fr auto; align-items: center; gap: 40px; min-height: 260px; padding: 55px clamp(24px,8vw,120px); overflow: hidden; background: #101113; }
 .instagram-band > *:not(.contour) { position: relative; z-index: 1; }
 .instagram-band h2, .contact-cta h2 { margin: 0; font: 400 clamp(33px,4.4vw,54px)/1.06 Georgia,serif; }
 .instagram-band > p { max-width: 310px; color: var(--muted); font-size: 12px; line-height: 1.8; }
@@ -144,7 +144,7 @@ img { max-width: 100%; }
 .footer-socials a:hover { color: var(--yellow); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 20px; padding-top: 17px; color: #747a7b; font-size: 9px; }
 .page-main { min-height: 65vh; }
-.page-hero { position: relative; padding: 85px clamp(24px,8vw,120px) 72px; overflow: hidden; border-bottom: 1px solid var(--line); background: radial-gradient(ellipse at 80% 10%,rgba(241,92,0,.1),transparent 42%),#070809; }
+.page-hero { position: relative; padding: 85px clamp(24px,8vw,120px) 72px; overflow: hidden; background: radial-gradient(ellipse at 80% 10%,rgba(241,92,0,.1),transparent 42%),#070809; }
 .page-hero > *:not(.hero-texture) { position: relative; z-index: 1; }
 .page-hero h1 { max-width: 900px; }
 .page-hero > p:last-child { max-width: 600px; margin: 20px 0 0; color: var(--muted); font-size: 14px; line-height: 1.8; }
@@ -289,4 +289,6 @@ h1, h2, h3 { font-family: "Grobold", Arial, sans-serif !important; }
 .hero-product::before, .product-card__image::before,
 .section--story::after, .section--products::after,
 .section--events::after, .contact-cta::after { display: none !important; }
+/* Keep section transitions clean without thin divider rules. */
+.footer-top, .detail-footer, .about-values { border-top: 0; border-bottom: 0; }
 
