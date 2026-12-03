@@ -284,4 +284,9 @@ h1, h2, h3 { font-family: "Grobold", Arial, sans-serif; }
 
 /* Keep all page and section headings on the same Grobold typeface. */
 h1, h2, h3 { font-family: "Grobold", Arial, sans-serif !important; }
+/* The palette reference images are swatches, not seamless background textures. */
+.hero-texture, .contour,
+.hero-product::before, .product-card__image::before,
+.section--story::after, .section--products::after,
+.section--events::after, .contact-cta::after { display: none !important; }
 
