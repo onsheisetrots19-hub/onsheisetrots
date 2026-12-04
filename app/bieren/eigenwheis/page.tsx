@@ -4,9 +4,9 @@ import Link from "next/link";
 import { siteConfig } from "../../../lib/site-config";
 
 export const metadata: Metadata = {
-  title: "EigenwHEIs",
+  title: "EigenwHEIs: onthulling in Deurne",
   description:
-    "EigenwHEIs is een eigen speciaalbier van Ons Heise Trots uit De Hei in Deurne. Ontdek het bier en vraag naar de actuele beschikbaarheid.",
+    "Lees het verhaal achter EigenwHEIs: de onthulling met drie monniken bij TPC Op Dreef in Deurne en de proeverij met Heise Tickets.",
 };
 
 const product = {
@@ -40,6 +40,52 @@ export default function EigenwheisPage() {
         <div className="detail-image detail-image--blue">
           <span className="detail-glow" />
           <Image src="/eigenwheis.png" alt="EigenwHEIs fles van Ons Heise Trots, 6,2% alcohol" width={900} height={1350} priority sizes="(max-width: 760px) 90vw, 45vw" />
+        </div>
+      </section>
+      <section className="section eigenwheis-memory" aria-labelledby="onthulling-title">
+        <div className="memory-heading">
+          <div>
+            <p className="eyebrow eyebrow--blue">Terugblik · 7 november 2025</p>
+            <h2 id="onthulling-title">De onthulling van EigenwHEIs</h2>
+          </div>
+          <p className="memory-lead">
+            Een tweede eigen bierke, onthuld met een vleugje mysterie en gevierd met een proeverij in Deurne.
+          </p>
+        </div>
+        <div className="memory-story">
+          <p>
+            Tussen een praatje aan de bar en een idee tijdens een lange avond ontstond de vraag: zouden we zelf een tweede bierke brouwen? Het plan groeide uit tot EigenwHEIs: een bier vol vriendschap, trots en een tikkeltje eigenwijsheid.
+          </p>
+          <p>
+            Op vrijdag 7 november 2025, vanaf 20.00 uur bij TPC Op Dreef in Deurne, kwamen drie monniken binnen. Zij onthulden het nieuwe bier. Dat mysterieuze moment maakte de presentatie extra bijzonder en luidde een avond vol proeven, bijpraten en samen het glas heffen in.
+          </p>
+        </div>
+        <div className="memory-ticket">
+          <div>
+            <p className="eyebrow eyebrow--blue">Proeven met een Heise Ticket</p>
+            <p>Bezoekers droegen hun Heise Ticket als ketting. De proeverij begon met de Hoefijzer Tripel, ging verder met EigenwHEIs en eindigde met een bier naar keuze.</p>
+          </div>
+          <Image
+            src="/heise-ticket-eigenwheis.png"
+            alt="Heise Ticket met Hoefijzer Tripel, EigenwHEIs als verrassing en daarna een bier naar keuze"
+            width={1240}
+            height={1748}
+            sizes="(max-width: 760px) 90vw, 360px"
+          />
+        </div>
+        <div className="memory-gallery" aria-label="Foto's van de presentatieavond van EigenwHEIs">
+          <figure>
+            <Image src="/eigenwheis-onthulling-monniken.jpg" alt="De drie monniken tijdens de onthulling van EigenwHEIs" width={1600} height={1067} sizes="(max-width: 760px) 90vw, 33vw" />
+            <figcaption>Het mysterieuze onthullingsmoment</figcaption>
+          </figure>
+          <figure>
+            <Image src="/eigenwheis-presentatie-proeverij.jpg" alt="Bezoekers proeven speciaalbier tijdens de presentatieavond van EigenwHEIs" width={1600} height={1024} sizes="(max-width: 760px) 90vw, 33vw" />
+            <figcaption>Samen proeven bij TPC Op Dreef</figcaption>
+          </figure>
+          <figure>
+            <Image src="/eigenwheis-presentatie-flessen.jpg" alt="Flessen EigenwHEIs klaar voor de presentatieavond in Deurne" width={1600} height={1067} sizes="(max-width: 760px) 90vw, 33vw" />
+            <figcaption>EigenwHEIs klaar om ontdekt te worden</figcaption>
+          </figure>
         </div>
       </section>
       <section className="section detail-footer"><p>EigenwHEIs is verkrijgbaar bij verkooppunten in Deurne en omgeving. De voorraad kan per locatie verschillen.</p><Link className="text-link" href="/contact">Stel ons een vraag <span>↗</span></Link></section>
