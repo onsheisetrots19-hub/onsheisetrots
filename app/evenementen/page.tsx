@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pastEvents, upcomingEvents, siteConfig } from "../../lib/site-config";
 
 export const metadata: Metadata = {
@@ -43,7 +44,7 @@ export default function EventsPage() {
             </article>
           ))}
         </div>
-        <p className="small-note">Sfeerfoto’s van evenementen voegen we toe zodra de juiste beelden beschikbaar zijn.</p>
+        <p className="small-note">Bekijk <Link className="text-link" href="/bieren/eigenwheis">de terugblik op de onthulling van EigenwHEIs <span>↗</span></Link>.</p>
       </section>
     </main>
   );
