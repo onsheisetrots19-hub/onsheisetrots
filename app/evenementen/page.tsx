@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { pastEvents, upcomingEvents, siteConfig } from "../../lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Evenementen en bierfestivals",
+  title: "Evenementen en bierfestivals in Deurne en Lierop",
   description:
-    "Ontmoet Brouwerij Ons Heise Trots op lokale evenementen in Deurne en omgeving, waaronder Eurosjopper, Princenbier en de Kerstmarkt in De Hei.",
+    "Bekijk foto's van Ons Heise Trots bij Eurosjopper 2026 in Lierop en ontdek lokale bierfestivals en evenementen in Deurne en omgeving.",
 };
 
 export default function EventsPage() {
@@ -44,6 +45,29 @@ export default function EventsPage() {
             </article>
           ))}
         </div>
+        <article className="eurosjopper-retrospective" aria-labelledby="eurosjopper-2026-title">
+          <p className="eyebrow eyebrow--orange">Festivalfoto’s · Lierop, Noord-Brabant</p>
+          <h3 id="eurosjopper-2026-title">Eurosjopper 2026</h3>
+          <p className="eurosjopper-intro">Tijdens Eurosjopper 2026 schonk Ons Heise Trots speciaalbier per glas aan festivalbezoekers. Deze foto’s laten de bar, het team en de sfeer op het festivalterrein in Lierop zien.</p>
+          <div className="memory-gallery eurosjopper-gallery" aria-label="Foto’s van Ons Heise Trots bij Eurosjopper 2026 in Lierop">
+            <figure>
+              <Image src="/eurosjopper-2026-speciaalbier-inschenken.jpeg" alt="Speciaalbier wordt ingeschonken aan de bar tijdens Eurosjopper 2026 in Lierop" width={1200} height={1600} sizes="(max-width: 620px) 90vw, 360px" />
+              <figcaption>Speciaalbier inschenken aan de festivalbar</figcaption>
+            </figure>
+            <figure>
+              <Image src="/eurosjopper-2026-team-achter-de-bar.jpeg" alt="Team achter de bar tijdens Eurosjopper 2026, met shirts met de tekst Speciale biertjes voor speciale momenten" width={1200} height={1600} sizes="(max-width: 620px) 90vw, 360px" />
+              <figcaption>Het team achter de bar in Ons Heise Trots-shirts</figcaption>
+            </figure>
+            <figure>
+              <Image src="/eurosjopper-2026-festivalbar-lierop.jpeg" alt="Festivalbezoekers bij de buitenbar tijdens Eurosjopper 2026 in Lierop" width={1200} height={1600} sizes="(max-width: 620px) 90vw, 360px" />
+              <figcaption>Bezoekers aan de bar op het festivalterrein</figcaption>
+            </figure>
+            <figure>
+              <Image src="/eurosjopper-2026-drukte-bij-de-bar.jpeg" alt="Bezoekers verzamelen zich bij de bar tijdens Eurosjopper 2026 in Lierop" width={1200} height={1600} sizes="(max-width: 620px) 90vw, 360px" />
+              <figcaption>De drukte en festivalsfeer bij de bar</figcaption>
+            </figure>
+          </div>
+        </article>
         <p className="small-note">Bekijk <Link className="text-link" href="/bieren/eigenwheis">de terugblik op de onthulling van EigenwHEIs <span>↗</span></Link>.</p>
       </section>
     </main>
