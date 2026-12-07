@@ -185,9 +185,18 @@ img { max-width: 100%; }
 .memory-gallery figure { min-width: 0; margin: 0; overflow: hidden; background: #101315; }
 .memory-gallery img { display: block; width: 100%; height: 220px; object-fit: contain; }
 .memory-gallery figcaption { padding: 12px 14px 14px; color: #d4d9da; font-size: 10px; line-height: 1.6; }
-.eurosjopper-retrospective { margin-top: 40px; }
-.eurosjopper-retrospective h3 { margin: 0 0 12px; font: 400 clamp(25px,3vw,36px)/1.15 "Grobold",Arial,sans-serif; }
-.eurosjopper-intro { max-width: 720px; margin: 0 0 22px; color: var(--muted); font-size: 12px; line-height: 1.9; }
+.eurosjopper-retrospective { margin-top: 34px; }
+.event-gallery-disclosure { border-top: 1px solid var(--line); }
+.event-gallery-disclosure:last-of-type { border-bottom: 1px solid var(--line); }
+.event-gallery-disclosure summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; cursor: pointer; list-style: none; }
+.event-gallery-disclosure summary::-webkit-details-marker { display: none; }
+.event-gallery-disclosure summary::after { display: grid; flex: 0 0 34px; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(241,92,0,.55); color: var(--orange); font-size: 20px; content: "+"; }
+.event-gallery-disclosure[open] summary::after { content: "−"; }
+.event-gallery-disclosure summary .eyebrow { margin-bottom: 8px; }
+.event-gallery-disclosure h3 { margin: 0; font: 400 clamp(25px,3vw,36px)/1.15 "Grobold",Arial,sans-serif; }
+.event-gallery-prompt { color: var(--muted); font-size: 10px; }
+.event-gallery-content { padding: 0 0 24px; }
+.event-gallery-intro { max-width: 720px; margin: 0 0 22px; color: var(--muted); font-size: 12px; line-height: 1.9; }
 .eurosjopper-gallery { grid-template-columns: repeat(4,minmax(0,1fr)); max-width: none; margin-inline: 0; }
 .about-story { display: grid; grid-template-columns: .8fr 1.2fr; gap: 10%; }
 .about-story h2 { font-size: clamp(36px,4vw,52px); }
