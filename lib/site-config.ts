@@ -61,6 +61,6 @@ export const upcomingEvents = [
 
 export const pastEvents = [
   { name: "Onthulling van EigenwHEIs", place: "TPC Op Dreef, Deurne · 7 november 2025", note: "Drie monniken onthulden het tweede bier van Ons Heise Trots tijdens een feestelijke proeverij." },
-  { name: "Eurosjopper", place: "Lierop", note: "Een festival waar we onze bieren per glas schenken." },
+  { name: "Eurosjopper 2026", place: "Lierop, Noord-Brabant", note: "Ons Heise Trots schonk speciaalbier per glas aan festivalbezoekers." },
   { name: "Kerstmarkt in De Hei", place: "De Hei, Deurne", note: "Een lokaal evenement waar bier, sixpacks en merchandise samenkomen." },
 ];
