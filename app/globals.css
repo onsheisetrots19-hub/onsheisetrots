@@ -188,13 +188,13 @@ img { max-width: 100%; }
 .eurosjopper-retrospective { margin-top: 34px; }
 .event-gallery-disclosure { border-top: 1px solid var(--line); }
 .event-gallery-disclosure:last-of-type { border-bottom: 1px solid var(--line); }
-.event-gallery-disclosure summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; cursor: pointer; list-style: none; }
+.event-gallery-disclosure summary { display: grid; grid-template-columns: minmax(0,1fr) 130px 24px; align-items: center; gap: 18px; padding: 18px 0; cursor: pointer; list-style: none; }
 .event-gallery-disclosure summary::-webkit-details-marker { display: none; }
-.event-gallery-disclosure summary::after { display: grid; flex: 0 0 34px; place-items: center; width: 34px; height: 34px; border: 1px solid rgba(241,92,0,.55); color: var(--orange); font-size: 20px; content: "+"; }
-.event-gallery-disclosure[open] summary::after { content: "−"; }
+.event-gallery-disclosure summary::after { color: var(--orange); font-size: 20px; line-height: 1; text-align: center; content: "↓"; }
+.event-gallery-disclosure[open] summary::after { content: "↑"; }
 .event-gallery-disclosure summary .eyebrow { margin-bottom: 8px; }
 .event-gallery-disclosure h3 { margin: 0; font: 400 clamp(25px,3vw,36px)/1.15 "Grobold",Arial,sans-serif; }
-.event-gallery-prompt { color: var(--muted); font-size: 10px; }
+.event-gallery-prompt { color: var(--muted); font-size: 10px; text-align: right; }
 .event-gallery-content { padding: 0 0 24px; }
 .event-gallery-intro { max-width: 720px; margin: 0 0 22px; color: var(--muted); font-size: 12px; line-height: 1.9; }
 .eurosjopper-gallery { grid-template-columns: repeat(4,minmax(0,1fr)); max-width: none; margin-inline: 0; }
@@ -287,6 +287,8 @@ h1, h2, h3 { font-family: "Grobold", Arial, sans-serif; }
   .eurosjopper-gallery { grid-template-columns: repeat(4,minmax(210px,1fr)); }
   .memory-gallery figure { scroll-snap-align: start; }
   .memory-gallery img { height: 200px; }
+  .event-gallery-disclosure summary { grid-template-columns: minmax(0,1fr) 95px 20px; gap: 10px; }
+  .event-gallery-prompt { font-size: 9px; }
   .story-columns { margin: 24px 0 0; }
   .section-title-row { align-items: flex-start; flex-direction: column; }
   .product-card { grid-template-columns: .85fr 1.15fr; min-height: 320px; }
