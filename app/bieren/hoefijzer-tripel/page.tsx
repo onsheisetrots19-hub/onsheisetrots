@@ -4,9 +4,9 @@ import Link from "next/link";
 import { siteConfig } from "../../../lib/site-config";
 
 export const metadata: Metadata = {
-  title: "Hoefijzer Tripel",
+  title: "Hoefijzer Tripel uit Deurne",
   description:
-    "Hoefijzer Tripel is het speciaalbier van Brouwerij Ons Heise Trots uit Deurne, sinds 2022. Ontdek het bier en vraag naar de actuele beschikbaarheid.",
+    "Ontdek Hoefijzer Tripel, een Belgische tripel van 8,3% met subtiele hop en een vleugje zoethoutwortel, van Ons Heise Trots uit Deurne.",
 };
 
 const product = {
@@ -14,7 +14,7 @@ const product = {
   "@type": "Product",
   name: "Hoefijzer Tripel",
   category: "Tripel",
-  description: "Eigen tripel van Brouwerij Ons Heise Trots uit De Hei in Deurne.",
+  description: "Belgische tripel van 8,3% met een subtiele hoptoets en een vleugje zoethoutwortel, van Ons Heise Trots uit De Hei in Deurne.",
   image: siteConfig.siteUrl + "/hoefijzer-tripel.png",
   brand: { "@type": "Brand", name: siteConfig.name },
   manufacturer: { "@type": "Organization", name: siteConfig.name },
@@ -29,8 +29,8 @@ export default function HoefijzerTripelPage() {
         <div className="detail-copy">
           <p className="eyebrow eyebrow--orange">Tripel · sinds 2022</p>
           <h1>Hoefijzer<br />Tripel</h1>
-          <p className="detail-lead">Een eigen tripel van Ons Heise Trots uit De Hei.</p>
-          <p>Hoefijzer Tripel is sinds 2022 onderdeel van ons assortiment. De fles bevat 8,3% alcohol. Vraag ons naar de actuele beschikbaarheid en verkooppunten.</p>
+          <p className="detail-lead">Een Belgische tripel van 8,3% uit De Hei.</p>
+          <p>Hoefijzer Tripel heeft een subtiele hoptoets en een vleugje zoethoutwortel. We ontwikkelen het recept zelf en laten het bier brouwen bij een externe brouwerij. Sinds 2022 is deze tripel onderdeel van ons assortiment. Vraag naar de actuele beschikbaarheid bij verkooppunten in Deurne en omgeving.</p>
           <div className="specs"><span>Bierstijl<strong>Tripel</strong></span><span>Alcohol<strong>8,3% vol.</strong></span><span>Herkomst<strong>De Hei, Deurne</strong></span></div>
           <div className="detail-actions">
             <a className="button button--orange" href={"mailto:" + siteConfig.email + "?subject=Bestellen%20Hoefijzer%20Tripel"}>Vraag naar beschikbaarheid <span>↗</span></a>
