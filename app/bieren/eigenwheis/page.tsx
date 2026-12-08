@@ -4,17 +4,17 @@ import Link from "next/link";
 import { siteConfig } from "../../../lib/site-config";
 
 export const metadata: Metadata = {
-  title: "EigenwHEIs: onthulling in Deurne",
+  title: "EigenwHEIs tarwebier uit Deurne",
   description:
-    "Lees het verhaal achter EigenwHEIs: de onthulling met drie monniken bij TPC Op Dreef in Deurne en de proeverij met Heise Tickets.",
+    "Ontdek EigenwHEIs, een soepel tarwebier van 6,2% met gerst, tarwe en hop. Ontwikkeld door Ons Heise Trots uit De Hei in Deurne.",
 };
 
 const product = {
   "@context": "https://schema.org",
   "@type": "Product",
   name: "EigenwHEIs",
-  category: "Speciaalbier",
-  description: "Eigen speciaalbier van Brouwerij Ons Heise Trots uit De Hei in Deurne.",
+  category: "Tarwebier",
+  description: "Soepel tarwebier van 6,2% met gerst, tarwe en hop, ontwikkeld door Ons Heise Trots uit De Hei in Deurne.",
   image: siteConfig.siteUrl + "/eigenwheis.png",
   brand: { "@type": "Brand", name: siteConfig.name },
   manufacturer: { "@type": "Organization", name: siteConfig.name },
@@ -29,8 +29,8 @@ export default function EigenwheisPage() {
         <div className="detail-copy">
           <p className="eyebrow eyebrow--blue">Speciaalbier · geïntroduceerd in 2025</p>
           <h1>EigenwHEIs</h1>
-          <p className="detail-lead">Een eigen bier van Ons Heise Trots, geworteld in De Hei.</p>
-          <p>EigenwHEIs werd in 2025 aan ons assortiment toegevoegd. De naam en het bier horen bij onze eigenheid en onze plek in De Hei. De fles bevat 6,2% alcohol.</p>
+          <p className="detail-lead">Een soepel tarwebier van 6,2%, ontwikkeld in De Hei.</p>
+          <p>EigenwHEIs is gemaakt met gerst, tarwe en hop. We ontwikkelen het recept zelf en laten het bier brouwen bij een externe brouwerij. Sinds de onthulling in 2025 is EigenwHEIs onderdeel van ons assortiment. Vraag naar de actuele beschikbaarheid bij verkooppunten in Deurne en omgeving.</p>
           <div className="specs"><span>Alcohol<strong>6,2% vol.</strong></span><span>Herkomst<strong>De Hei, Deurne</strong></span></div>
           <div className="detail-actions">
             <a className="button button--blue" href={"mailto:" + siteConfig.email + "?subject=Bestellen%20EigenwHEIs"}>Vraag naar beschikbaarheid <span>↗</span></a>
