@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { HomepageMotion } from "../components/homepage-motion";
 import { ProductCard } from "../components/product-card";
 import { products, salesPoints, siteConfig, upcomingEvents } from "../lib/site-config";
 
@@ -37,6 +38,7 @@ export default function Home() {
   };
 
   return (
+    <HomepageMotion>
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
@@ -65,11 +67,11 @@ export default function Home() {
       </section>
 
       <section className="section section--story">
-        <div className="section-heading">
+        <div className="section-heading" data-reveal="left">
           <p className="eyebrow eyebrow--orange">Een verhaal uit De Hei</p>
           <h2>Vriendschap werd een brouwerij.<br /><em>Trots werd Ons Heise Trots.</em></h2>
         </div>
-        <div className="story-columns">
+        <div className="story-columns" data-reveal>
           <p>Ons Heise Trots begon in 2019 met zes vrienden uit de carnavalsvereniging in De Hei. Wat startte als een gezamenlijk idee groeide uit tot een kleinschalig biermerk uit Deurne, met speciaalbier voor bijzondere momenten én voor een gewone gezellige avond.</p>
           <div>
             <p>We ontwikkelen onze recepten zelf en laten onze bieren brouwen bij een externe brouwerij. Zo maken we speciaalbier met een eigen karakter, geworteld in De Hei. We houden van goed bier dat uitnodigt om te proeven: kleinschalig, lokaal en toegankelijk.</p>
@@ -79,23 +81,23 @@ export default function Home() {
       </section>
 
       <section className="section section--products">
-        <div className="section-title-row">
+        <div className="section-title-row" data-reveal="left">
           <div><p className="eyebrow eyebrow--orange">Kleinschalig speciaalbier uit Deurne</p><h2>Maak kennis met onze bieren</h2></div>
           <Link className="text-link" href="/bieren">Bekijk alle bieren <span>↗</span></Link>
         </div>
-        <div className="product-grid">
+        <div className="product-grid" data-reveal>
           {products.map((product) => <ProductCard key={product.slug} product={product} />)}
         </div>
       </section>
 
       <section className="section section--retail">
-        <div className="section-heading">
+        <div className="section-heading" data-reveal="left">
           <p className="eyebrow eyebrow--orange">Lokaal te vinden</p>
           <h2>Proef Ons Heise Trots<br />in Deurne en omgeving.</h2>
           <p className="section-intro">Proef Ons Heise Trots bij winkels, sportkantines en horecazaken in Deurne, Liessel en omliggende plaatsen. Woon je ergens anders in Nederland of wil je weten welk verkooppunt het bier op voorraad heeft? Neem gerust contact met ons op.</p>
           <Link className="button button--outline" href="/verkooppunten">Bekijk alle verkooppunten <span>↗</span></Link>
         </div>
-        <div className="retail-feature">
+        <div className="retail-feature" data-reveal>
           <div className="contour contour--orange" aria-hidden="true" />
           <p className="retail-number">{salesPoints.length}</p>
           <p>verkooppunten in de regio</p>
@@ -104,11 +106,11 @@ export default function Home() {
       </section>
 
       <section className="section section--events">
-        <div className="section-title-row">
+        <div className="section-title-row" data-reveal="left">
           <div><p className="eyebrow eyebrow--orange">Samen proosten in de buurt</p><h2>Ontmoet Ons Heise Trots op een evenement.</h2></div>
           <Link className="text-link" href="/evenementen">Evenementen bekijken <span>↗</span></Link>
         </div>
-        <div className="event-grid">
+        <div className="event-grid" data-reveal>
           {upcomingEvents.map((event) => (
             <article className="event-card" key={event.name}>
               <span className="event-symbol" aria-hidden="true">✦</span>
@@ -121,7 +123,7 @@ export default function Home() {
         <p className="small-note">Data en aanwezigheid kunnen wijzigen. Volg onze socials voor de actuele agenda.</p>
       </section>
 
-      <section className="instagram-band">
+      <section className="instagram-band" data-reveal>
         <div className="contour contour--orange" aria-hidden="true" />
         <div>
           <p className="eyebrow">Volg Ons Heise Trots</p>
@@ -132,11 +134,11 @@ export default function Home() {
       </section>
 
       <section className="section section--faq" aria-labelledby="faq-title">
-        <div className="section-heading">
+        <div className="section-heading" data-reveal="left">
           <p className="eyebrow eyebrow--orange">Veelgestelde vragen</p>
           <h2 id="faq-title">Over Ons Heise Trots en onze bieren</h2>
         </div>
-        <div className="faq-list">
+        <div className="faq-list" data-reveal>
           {questions.map(([question, answer]) => (
             <details className="faq-item" key={question}>
               <summary>{question}<span aria-hidden="true">+</span></summary>
@@ -146,11 +148,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="contact-cta">
+      <section className="contact-cta" data-reveal>
         <p className="eyebrow eyebrow--orange">Bier bestellen of verkooppunt worden?</p>
         <h2>Proef Ons Heise Trots.<br /><em>Of schenk het bij jou.</em></h2>
         <Link className="button button--orange" href="/contact">Bestellen of samenwerken <span>↗</span></Link>
       </section>
     </main>
+    </HomepageMotion>
   );
 }
