@@ -329,3 +329,18 @@ h1, h2, h3 { font-family: "Grobold", Arial, sans-serif !important; }
 /* Keep section transitions clean without thin divider rules. */
 .footer-top, .detail-footer, .about-values { border-top: 0; border-bottom: 0; }
 
+/* Keep the visible homepage answers readable and aligned with the FAQ markup. */
+.section--faq { background: #08090a; }
+.faq-list { max-width: 900px; margin: 34px 0 0 18%; }
+.faq-item { border-top: 1px solid var(--line); }
+.faq-item:last-child { border-bottom: 1px solid var(--line); }
+.faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 18px 0; cursor: pointer; list-style: none; color: var(--white); font-size: 13px; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary span { color: var(--orange); font-size: 20px; line-height: 1; }
+.faq-item[open] summary span { font-size: 0; }
+.faq-item[open] summary span::after { content: "−"; font-size: 20px; }
+.faq-item > p { max-width: 780px; margin: 0 0 18px; color: var(--muted); font-size: 12px; line-height: 1.85; }
+@media (max-width: 620px) {
+  .faq-list { margin: 25px 0 0; }
+}
+
