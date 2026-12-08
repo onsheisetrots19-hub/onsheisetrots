@@ -44,7 +44,7 @@ export default function Home() {
         <div className="hero-texture hero-texture--orange" aria-hidden="true" />
         <div className="hero-copy">
           <h1>Speciale bieren voor <em>speciale momenten.</em></h1>
-          <p className="hero-subtitle">Brouwerij Ons Heise Trots maakt kleinschalig speciaalbier in De Hei, Deurne. Onze bieren zijn toegankelijk voor nieuwsgierige proevers én voor liefhebbers die graag iets nieuws ontdekken. Met trots gebrouwen, met plezier gedronken.</p>
+          <p className="hero-subtitle">Ons Heise Trots is een speciaalbiermerk uit De Hei in Deurne. We ontwikkelen onze recepten zelf en laten onze bieren brouwen bij een externe brouwerij. Onze bieren zijn er voor nieuwsgierige proevers én liefhebbers die graag iets nieuws ontdekken.</p>
           <div className="hero-actions">
             <Link className="button button--orange" href="/bieren">Ontdek onze bieren <span>↘</span></Link>
             <Link className="button button--outline" href="/verkooppunten">Waar verkrijgbaar? <span>↗</span></Link>
@@ -129,6 +129,21 @@ export default function Home() {
         </div>
         <p>Volg Ons Heise Trots voor nieuws over EigenwHEIs en Hoefijzer Tripel, lokale evenementen en momenten uit De Hei in Deurne. Je kunt ons daar ook een bericht sturen over bestellen of samenwerken.</p>
         <a className="button button--light" href={siteConfig.instagram} target="_blank" rel="noreferrer">Volg ons op Instagram <span>↗</span></a>
+      </section>
+
+      <section className="section section--faq" aria-labelledby="faq-title">
+        <div className="section-heading">
+          <p className="eyebrow eyebrow--orange">Veelgestelde vragen</p>
+          <h2 id="faq-title">Over Ons Heise Trots en onze bieren</h2>
+        </div>
+        <div className="faq-list">
+          {questions.map(([question, answer]) => (
+            <details className="faq-item" key={question}>
+              <summary>{question}<span aria-hidden="true">+</span></summary>
+              <p>{answer}</p>
+            </details>
+          ))}
+        </div>
       </section>
 
       <section className="contact-cta">
