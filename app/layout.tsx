@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | Ons Heise Trots",
   },
   description:
-    "Ontdek Brouwerij Ons Heise Trots: een lokale speciaalbierbrouwerij uit De Hei in Deurne. Speciale bieren voor speciale momenten.",
+    "Ontdek de speciaalbieren van Ons Heise Trots, een biermerk uit De Hei in Deurne. We ontwikkelen eigen recepten en laten onze bieren brouwen bij een externe brouwerij.",
   applicationName: "Ons Heise Trots",
   openGraph: {
     title: "Ons Heise Trots | Homepage",
@@ -31,10 +31,11 @@ const organization = {
   "@type": "Organization",
   name: siteConfig.name,
   description:
-    "Kleine speciaalbierbrouwerij uit De Hei in Deurne, Noord-Brabant. Ontwikkelt eigen recepten; het bier wordt gebrouwen bij een externe brouwerij.",
+    "Speciaalbiermerk uit De Hei in Deurne, Noord-Brabant. Ontwikkelt eigen recepten; het bier wordt gebrouwen bij een externe brouwerij.",
   email: siteConfig.email,
   url: siteConfig.siteUrl,
-  sameAs: [siteConfig.instagram, siteConfig.facebook],
+  logo: siteConfig.siteUrl + "/logo-ons-heise-trots.png",
+  sameAs: [siteConfig.instagram, siteConfig.facebook, siteConfig.untappd],
   address: {
     "@type": "PostalAddress",
     addressLocality: "Deurne",
