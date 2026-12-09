@@ -33,7 +33,8 @@ export default function EigenwheisPage() {
           <p>EigenwHEIs is gemaakt met gerst, tarwe en hop. We ontwikkelen het recept zelf en laten het bier brouwen bij een externe brouwerij. Sinds de onthulling in 2025 is EigenwHEIs onderdeel van ons assortiment. Vraag naar de actuele beschikbaarheid bij verkooppunten in Deurne en omgeving.</p>
           <div className="specs"><span>Alcohol<strong>6,2% vol.</strong></span><span>Herkomst<strong>De Hei, Deurne</strong></span></div>
           <div className="detail-actions">
-            <a className="button button--blue" href={"mailto:" + siteConfig.email + "?subject=Bestellen%20EigenwHEIs"}>Vraag naar beschikbaarheid <span>↗</span></a>
+            <a className="button button--blue" href={"mailto:" + siteConfig.email + "?subject=Bestellen%20EigenwHEIs"}>Vraag via e-mail <span>↗</span></a>
+            <a className="button button--outline" href={siteConfig.instagram} target="_blank" rel="noreferrer">DM via Instagram <span>↗</span></a>
             <Link className="text-link" href="/verkooppunten">Waar verkrijgbaar? <span>↗</span></Link>
           </div>
         </div>
