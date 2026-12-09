@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { MobileMenu } from "./mobile-menu";
 import { siteConfig } from "../lib/site-config";
 
 const links = [
@@ -21,6 +22,7 @@ export function SiteHeader() {
         <a href={siteConfig.untappd} target="_blank" rel="noreferrer">Untappd ↗</a>
         <Link className="nav-cta" href="/contact">Bestellen <span>↗</span></Link>
       </nav>
+      <MobileMenu links={links} untappd={siteConfig.untappd} />
     </header>
   );
 }
