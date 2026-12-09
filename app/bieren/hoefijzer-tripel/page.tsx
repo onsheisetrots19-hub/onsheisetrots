@@ -33,7 +33,8 @@ export default function HoefijzerTripelPage() {
           <p>Hoefijzer Tripel heeft een subtiele hoptoets en een vleugje zoethoutwortel. We ontwikkelen het recept zelf en laten het bier brouwen bij een externe brouwerij. Sinds 2022 is deze tripel onderdeel van ons assortiment. Vraag naar de actuele beschikbaarheid bij verkooppunten in Deurne en omgeving.</p>
           <div className="specs"><span>Bierstijl<strong>Tripel</strong></span><span>Alcohol<strong>8,3% vol.</strong></span><span>Herkomst<strong>De Hei, Deurne</strong></span></div>
           <div className="detail-actions">
-            <a className="button button--orange" href={"mailto:" + siteConfig.email + "?subject=Bestellen%20Hoefijzer%20Tripel"}>Vraag naar beschikbaarheid <span>↗</span></a>
+            <a className="button button--orange" href={"mailto:" + siteConfig.email + "?subject=Bestellen%20Hoefijzer%20Tripel"}>Vraag via e-mail <span>↗</span></a>
+            <a className="button button--outline" href={siteConfig.instagram} target="_blank" rel="noreferrer">DM via Instagram <span>↗</span></a>
             <Link className="text-link" href="/verkooppunten">Waar verkrijgbaar? <span>↗</span></Link>
           </div>
         </div>
