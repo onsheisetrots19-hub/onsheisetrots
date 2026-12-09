@@ -41,6 +41,7 @@ img { max-width: 100%; }
 .site-header nav a:hover { color: var(--yellow); }
 .site-header nav .nav-cta { padding: 11px 15px; border: 1px solid var(--orange); color: var(--white); }
 .nav-cta span { padding-left: 12px; color: var(--orange); }
+.mobile-menu { display: none; }
 .hero { position: relative; display: grid; grid-template-columns: 1.08fr .92fr; align-items: center; min-height: 610px; padding: 65px clamp(24px,8vw,120px) 68px; overflow: hidden; background: radial-gradient(ellipse at 75% 48%,rgba(241,92,0,.1),transparent 40%),var(--black); }
 .hero-copy { position: relative; z-index: 2; max-width: 630px; }
 .eyebrow { margin: 0 0 18px; color: var(--orange); font-size: 10px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
@@ -235,13 +236,30 @@ img { max-width: 100%; }
 .contact-form .button { justify-self: start; cursor: pointer; }
 .contact-form > p { margin: 0; color: #838a8b; font-size: 9px; line-height: 1.6; }
 @media (max-width: 850px) {
-  .site-header { align-items: flex-start; flex-direction: column; gap: 18px; }
-  .site-header nav { flex-wrap: wrap; gap: 12px 18px; }
+  .site-header { align-items: center; flex-direction: row; gap: 16px; }
+  .site-header > nav { display: none; }
+  .mobile-menu { position: relative; display: block; }
+  .mobile-menu__toggle { display: grid; place-items: center; width: 46px; height: 46px; padding: 0; border: 1px solid rgba(241,92,0,.7); background: #101213; color: var(--white); cursor: pointer; }
+  .mobile-menu__icon { display: grid; gap: 5px; width: 19px; }
+  .mobile-menu__icon i { display: block; width: 19px; height: 2px; background: var(--white); transition: transform .2s ease, opacity .2s ease; }
+  .mobile-menu__toggle.is-open .mobile-menu__icon i:first-child { transform: translateY(7px) rotate(45deg); }
+  .mobile-menu__toggle.is-open .mobile-menu__icon i:nth-child(2) { opacity: 0; }
+  .mobile-menu__toggle.is-open .mobile-menu__icon i:last-child { transform: translateY(-7px) rotate(-45deg); }
+  .mobile-menu__panel { position: absolute; top: calc(100% + 13px); right: 0; z-index: 30; display: grid; width: min(340px, calc(100vw - 28px)); gap: 0; padding: 10px; border: 1px solid var(--line); background: #0c0e10; box-shadow: 0 18px 45px rgba(0,0,0,.5); animation: menu-panel-in .18s ease-out both; }
+  .mobile-menu__panel[hidden] { display: none; }
+  .mobile-menu__panel a { display: flex; align-items: center; justify-content: space-between; min-height: 46px; padding: 12px 13px; border-bottom: 1px solid var(--line); color: #e4e6e5; font-size: 12px; }
+  .mobile-menu__panel a:hover { background: #171a1c; color: var(--yellow); }
+  .mobile-menu__panel .nav-cta { margin-top: 9px; border: 0; background: var(--orange); color: #080808; }
+  .mobile-menu__panel .nav-cta span { color: #080808; }
   .hero { grid-template-columns: 1fr .8fr; padding-right: 5vw; padding-left: 7vw; }
   .product-grid { grid-template-columns: 1fr; }
   .product-card { min-height: 360px; }
   .instagram-band { grid-template-columns: 1fr 1fr; }
   .instagram-band .button { justify-self: start; }
+}
+@keyframes menu-panel-in {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 /* Brand fonts and the horizontal team photo slider */
