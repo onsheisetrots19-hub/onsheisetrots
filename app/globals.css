@@ -228,6 +228,8 @@ img { max-width: 100%; }
 .contact-details > a { display: flex; justify-content: space-between; width: min(100%,340px); padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
 .contact-details > a span { color: var(--orange); }
 .contact-details > p { max-width: 340px; margin-top: 22px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.contact-channel-actions { display: grid; width: min(100%,340px); gap: 11px; margin: 8px 0 17px; }
+.contact-channel-actions .button { width: 100%; }
 .contact-form { display: grid; gap: 15px; }
 .contact-form label { display: grid; gap: 7px; color: #d4d7d7; font-size: 10px; }
 .contact-form input, .contact-form textarea { width: 100%; padding: 12px 13px; border: 1px solid rgba(255,255,255,.2); border-radius: 0; outline: none; background: #101315; color: var(--white); font: 13px "EDO",Arial,sans-serif; }
