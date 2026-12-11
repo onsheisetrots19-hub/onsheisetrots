@@ -31,6 +31,7 @@ export default function SalesPointsPage() {
                     <span className="sales-pin">✦</span>
                     <h3>{point.name}</h3>
                     <p>{point.place}</p>
+                    {point.takeHome && <p className="sales-card__availability">Flesjes en verpakkingen voor thuis</p>}
                   </article>
                 ))}
               </div>
