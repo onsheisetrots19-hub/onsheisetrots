@@ -17,14 +17,14 @@ export const products = [
   {
     slug: "eigenwheis",
     name: "EigenwHEIs",
-    style: "Speciaalbier",
+    style: "Tarwebier",
     alcohol: "6,2% vol.",
     year: "Geïntroduceerd in 2025",
     image: "/eigenwheis.png",
     alt: "Fles EigenwHEIs speciaalbier van Brouwerij Ons Heise Trots",
     accent: "blue",
     description:
-      "EigenwHEIs is een soepel tarwebier van 6,2%, ontwikkeld door vrienden uit De Hei in Deurne. Met gerst, tarwe en hop is dit toegankelijke speciaalbier gemaakt om samen van te genieten. Vraag ons naar de actuele beschikbaarheid.",
+      "EigenwHEIs is een zacht en soepel tarwebier van 6,2%, gemaakt met gerst, tarwe en hop. Verkrijgbaar per fles, in een Ons Heise Trots-sixpack of in een doos van 24.",
   },
   {
     slug: "hoefijzer-tripel",
@@ -36,21 +36,21 @@ export const products = [
     alt: "Fles Hoefijzer Tripel van Brouwerij Ons Heise Trots",
     accent: "orange",
     description:
-      "Hoefijzer Tripel is een Belgische tripel van 8,3% met een subtiele hoptoets en een vleugje zoethoutwortel. Dit speciaalbier van Ons Heise Trots uit Deurne maakt sinds 2022 deel uit van ons assortiment.",
+      "Hoefijzer Tripel is een soepele Belgische tripel van 8,3%, met zoete tonen van zoethoutwortel en een subtiele hoptoets. Verkrijgbaar per fles, in een Ons Heise Trots-sixpack of in een doos van 24.",
   },
 ];
 
 export const salesPoints = [
-  { name: "PLUS Bouwmans", category: "Winkels", place: "Deurne" },
-  { name: "Tennisclub Op Dreef", category: "Sportkantines", place: "Deurne" },
-  { name: "SJVV", category: "Sportkantines", place: "Deurne" },
-  { name: "SV Deurne Walsberg", category: "Sportkantines", place: "Walsberg, Deurne" },
-  { name: "De Snackbar", category: "Horeca", place: "Deurne" },
-  { name: "Walhalla", category: "Horeca", place: "Deurne" },
-  { name: "Hofke van Marijke", category: "Horeca", place: "Deurne" },
-  { name: "Perron Deurne", category: "Horeca", place: "Deurne" },
-  { name: "Toeristisch Deurne", category: "Overige verkooppunten", place: "Deurne" },
-  { name: "BOP Liessel", category: "Overige verkooppunten", place: "Liessel" },
+  { name: "PLUS Bouwmans", category: "Winkels", place: "Sint Jozef, Deurne", takeHome: true },
+  { name: "Tennisclub Op Dreef", category: "Sportkantines", place: "Deurne", takeHome: false },
+  { name: "SJVV", category: "Sportkantines", place: "Deurne", takeHome: false },
+  { name: "SV Deurne Walsberg", category: "Sportkantines", place: "Walsberg, Deurne", takeHome: false },
+  { name: "De Snackbar", category: "Horeca", place: "Deurne", takeHome: false },
+  { name: "Walhalla", category: "Horeca", place: "Deurne", takeHome: false },
+  { name: "Hofke van Marijke", category: "Horeca", place: "Deurne", takeHome: false },
+  { name: "Perron Deurne", category: "Horeca", place: "Deurne", takeHome: false },
+  { name: "Toeristisch Deurne", category: "Overige verkooppunten", place: "Deurne", takeHome: true },
+  { name: "BOP Liessel", category: "Overige verkooppunten", place: "Liessel", takeHome: true },
 ];
 
 export const upcomingEvents = [
