@@ -94,11 +94,14 @@ img { max-width: 100%; }
 .beer-photo-section { background: #08090a; }
 .beer-photo-section .section-heading { max-width: 780px; margin-bottom: 32px; }
 .beer-photo-section h2 { margin: 0; font: 400 clamp(34px,4.6vw,58px)/1.08 "Grobold",Arial,sans-serif; }
-.beer-photo-gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; }
+.beer-photo-gallery { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px; max-width: 1080px; margin-inline: auto; }
 .beer-photo-card { min-width: 0; margin: 0; overflow: hidden; border: 1px solid var(--line); background: #101315; }
-.beer-photo-card img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.beer-photo-card img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .beer-photo-card--pack img, .beer-photo-card--glass img { object-position: center 70%; }
 .beer-photo-card figcaption { min-height: 48px; padding: 14px 16px; color: #d4d9da; font-size: 10px; line-height: 1.5; }
+.beers-page .product-card__image { min-height: 340px; }
+.beers-page .product-card__image img { max-height: 340px; transform: scale(1.08); }
+.beers-page .product-card:hover .product-card__image img { transform: scale(1.12); }
 .product-card { display: grid; grid-template-columns: .95fr 1.05fr; min-height: 400px; overflow: hidden; border: 1px solid var(--line); background: linear-gradient(135deg,#111416,#0a0c0d); }
 .product-card__image { position: relative; display: flex; align-items: center; justify-content: center; min-height: 390px; overflow: hidden; }
 .product-card__image::before { position: absolute; top: 0; right: 0; width: 100%; height: 170px; background-repeat: no-repeat; background-size: 868px 435px; background-position: -247px 0; content: ""; opacity: .3; pointer-events: none; mix-blend-mode: screen; }
@@ -270,6 +273,7 @@ img { max-width: 100%; }
   .product-grid { grid-template-columns: 1fr; }
   .beer-photo-gallery { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .product-card { min-height: 360px; }
+  .beers-page .product-card__image { min-height: 340px; }
   .instagram-band { grid-template-columns: 1fr 1fr; }
   .instagram-band .button { justify-self: start; }
 }
@@ -333,7 +337,10 @@ h1, h2, h3 { font-family: "Grobold", Arial, sans-serif; }
   .product-card__image img { transform: scale(1.4); }
   .product-card:hover .product-card__image img { transform: scale(1.45); }
   .event-grid, .sales-grid { grid-template-columns: 1fr; }
-  .beer-photo-gallery { grid-template-columns: 1fr; }
+  .beer-photo-gallery { grid-template-columns: 1fr; max-width: 480px; }
+  .beers-page .product-card__image { min-height: 300px; }
+  .beers-page .product-card__image img { max-height: 300px; transform: scale(1.04); }
+  .beers-page .product-card:hover .product-card__image img { transform: scale(1.08); }
   .instagram-band { grid-template-columns: 1fr; gap: 15px; padding: 50px 7vw; }
   .instagram-band > p { margin: 0; }
   .footer-top { grid-template-columns: 1fr; gap: 6px; }
