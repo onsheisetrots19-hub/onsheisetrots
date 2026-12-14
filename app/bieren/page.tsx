@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function BeersPage() {
   return (
-    <main className="page-main">
+    <main className="page-main beers-page">
       <section className="page-hero">
         <p className="eyebrow eyebrow--orange">Eigen recepten uit De Hei</p>
         <h1>Twee bieren.<br /><em>Eigen karakter.</em></h1>
