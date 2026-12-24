@@ -106,11 +106,12 @@ img { max-width: 100%; }
 .untappd-checkins .section-heading { max-width: 780px; margin-bottom: 30px; }
 .untappd-checkins .section-heading h2 { margin: 0; font: 400 clamp(34px,4.6vw,58px)/1.08 "Grobold",Arial,sans-serif; }
 .untappd-checkins .section-intro { margin: 12px 0 0; }
-.untappd-checkins__grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 14px; max-width: 1080px; }
-.untappd-checkin { min-width: 0; border: 1px solid var(--line); background: #101315; }
-.untappd-checkin a { display: flex; min-height: 112px; flex-direction: column; justify-content: space-between; gap: 20px; padding: 18px; }
-.untappd-checkin a > span:first-child { color: var(--white); font-size: 13px; line-height: 1.65; }
-.untappd-checkin a:hover > span:first-child { color: var(--yellow); }
+.untappd-checkins__grid { display: grid; grid-auto-columns: minmax(270px,32vw); grid-auto-flow: column; gap: 16px; overflow-x: auto; overscroll-behavior-inline: contain; padding: 3px 2px 18px; scroll-snap-type: x mandatory; scrollbar-color: var(--orange) #17191a; }
+.untappd-checkin { min-width: 0; overflow: hidden; border: 1px solid var(--line); background: #101315; scroll-snap-align: start; }
+.untappd-checkin a { display: flex; height: 100%; min-height: 190px; flex-direction: column; gap: 15px; padding: 0 16px 16px; }
+.untappd-checkin__image { display: block; width: calc(100% + 32px); height: 190px; margin: 0 -16px; object-fit: cover; background: #08090a; }
+.untappd-checkin__title { padding-top: 16px; color: var(--white); font-size: 13px; line-height: 1.65; }
+.untappd-checkin a:hover .untappd-checkin__title { color: var(--yellow); }
 .untappd-checkin__meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: var(--muted); font-size: 10px; }
 .untappd-checkin__meta > span { color: var(--yellow); }
 .untappd-checkins__empty { max-width: 1080px; padding: 18px; border: 1px solid var(--line); color: var(--muted); }
@@ -351,7 +352,7 @@ h1, h2, h3 { font-family: "Grobold", Arial, sans-serif; }
   .product-card:hover .product-card__image img { transform: scale(1.45); }
   .event-grid, .sales-grid { grid-template-columns: 1fr; }
   .beer-photo-gallery { grid-template-columns: 1fr; max-width: 480px; }
-  .untappd-checkins__grid { grid-template-columns: 1fr; }
+  .untappd-checkins__grid { grid-auto-columns: minmax(78vw, 84vw); }
   .beers-page .product-card__image { min-height: 300px; }
   .beers-page .product-card__image img { max-height: 300px; transform: scale(1.04); }
   .beers-page .product-card:hover .product-card__image img { transform: scale(1.08); }
