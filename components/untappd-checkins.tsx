@@ -3,6 +3,7 @@ type Checkin = {
   url: string;
   rating: string;
   date: string;
+  image?: string;
 };
 
 const feedUrl = "https://untappd.com/rss/brewery/532097";
@@ -23,6 +24,22 @@ function readTag(xml: string, tag: string) {
   return match ? decodeXml(match[1]) : "";
 }
 
+function readImage(item: string) {
+  const imageMatch =
+    item.match(/<(?:media:content|media:thumbnail|enclosure)\b[^>]*\burl=["']([^"']+)["']/i) ??
+    item.match(/<img\b[^>]*\bsrc=["']([^"']+)["']/i);
+  if (!imageMatch) return undefined;
+
+  const imageUrl = decodeXml(imageMatch[1]);
+  try {
+    const url = new URL(imageUrl);
+    const untappdHosts = ["assets.untappd.com", "images.untp.beer", "untappd.s3.amazonaws.com"];
+    return url.protocol === "https:" && untappdHosts.includes(url.hostname) ? imageUrl : undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 async function getRecentCheckins(): Promise<Checkin[]> {
   try {
     const response = await fetch(feedUrl, {
@@ -40,6 +57,7 @@ async function getRecentCheckins(): Promise<Checkin[]> {
         return {
           title: readTag(item, "title"),
           url: readTag(item, "link"),
+          image: readImage(item),
           rating: description.match(/\(([^()]*(?:Stars?|Rating)[^()]*)\)/i)?.[1] ?? "",
           date: Number.isNaN(date.getTime())
             ? ""
@@ -67,7 +85,15 @@ export async function UntappdCheckins() {
           {checkins.map((checkin) => (
             <article className="untappd-checkin" key={checkin.url}>
               <a href={checkin.url} target="_blank" rel="noreferrer">
-                <span>{checkin.title}</span>
+                {checkin.image && (
+                  <img
+                    className="untappd-checkin__image"
+                    src={checkin.image}
+                    alt={`Foto bij Untappd-check-in: ${checkin.title}`}
+                    loading="lazy"
+                  />
+                )}
+                <span className="untappd-checkin__title">{checkin.title}</span>
                 <span className="untappd-checkin__meta">
                   {checkin.rating && <span>{checkin.rating}</span>}
                   {checkin.date && <time>{checkin.date}</time>}
