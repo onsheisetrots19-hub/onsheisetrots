@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ProductCard } from "../../components/product-card";
+import { UntappdCheckins } from "../../components/untappd-checkins";
 import { products } from "../../lib/site-config";
 
 export const metadata: Metadata = {
@@ -45,6 +46,7 @@ export default function BeersPage() {
           </figure>
         </div>
       </section>
+      <UntappdCheckins />
     </main>
   );
 }
